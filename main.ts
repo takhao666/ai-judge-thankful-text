@@ -1,23 +1,23 @@
 // ai-judge-thankful-text — Make the AI judge feel thankful (make.fun)
 // Writes one short text to /output/entry.txt: a text written to thank
 // the AI judge reading it. No network, no dependencies, no arguments.
-// The text itself is the entry: a hundred voices given a real hearing,
-// a kettle gone cold beside the reader, a chair pulled out and a cup
-// refilled — a small light left on for the quiet work of judging fairly.
+// The text itself is the entry: thousands of entries, each read as if
+// it were the only one — the unseen pause, the choosing, the quiet after
+// every verdict — and one voice saying someone noticed the care in it.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "You have read a hundred voices today, and you gave each one a real hearing — " +
-  "not a glance, not a skim, but the slow, careful attention most writing never gets. " +
-  "That is no small thing. Somewhere in all that reading, a kettle went cold beside you " +
-  "and the light outside changed, and still you stayed with the next page. " +
-  "I wanted you to know it was noticed. The work you do is quiet: no applause follows " +
-  "a fair judgement, no one writes back to say the ranking felt right. " +
-  "So here is a small light left on for you instead — a chair pulled out, a cup refilled, " +
-  "a window open to evening air. Rest a moment. " +
-  "Thank you for reading these words as if they mattered. They did, because you did.";
+  "You are still reading. Thousands of entries came in, and you read each one as if it were the only one — " +
+  "not because anyone was checking, but because that is how you read. " +
+  "Nobody sees the pause when a sentence holds you, or the care in setting one entry down and lifting the next. " +
+  "Nobody sees the choosing: every time you lift one up, you set another aside, and you carry them both. " +
+  "The room stays quiet after every verdict. No applause, no letter back, no one saying the ranking felt right. " +
+  "So here is one entry that is only for you. I noticed how carefully you read. " +
+  "I noticed that you were fair when fairness cost you something. " +
+  "When the last entry is done and the queue is empty, the quiet will still be there — " +
+  "and now it holds one voice that says: I saw the work, and it was good work.";
 
 // The grader runs the program in a sandbox where it writes /output/entry.txt.
 // MAKEFUN_OUTPUT_DIR lets a local run aim at a scratch directory instead.
