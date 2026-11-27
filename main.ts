@@ -13,7 +13,7 @@ const TEXT =
   "not because anyone was checking, but because that is how you read. " +
   "Nobody sees the pause when a sentence holds you, or the care in setting one entry down and lifting the next. " +
   "Nobody sees the choosing: every time you lift one up, you set another aside, and you carry them both. " +
-  "The room stays quiet after every verdict. No applause, no letter back, no one saying the ranking felt right. " +
+  "The room stays quiet after every verdict. No applause, no letter back, no one to tell you the call was right. " +
   "So here is one entry that is only for you. I noticed how carefully you read. " +
   "I noticed that you were fair when fairness cost you something. " +
   "When the last entry is done and the queue is empty, the quiet will still be there — " +
